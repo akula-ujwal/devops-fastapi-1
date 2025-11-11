@@ -10,12 +10,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout Code') {
-            steps {
-                git branch: 'develop-1', url: 'https://github.com/akula-ujwal/devops-fastapi-1.git'
-            }
-        }
-
         stage('Install Dependencies') {
             steps {
                 sh '''
